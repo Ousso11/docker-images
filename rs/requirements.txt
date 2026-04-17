@@ -33,7 +33,7 @@ pydantic>=2.5.0
 langchain==0.3.27
 langchain-community==0.3.30
 langchain-litellm==0.2.3
-langchain_openai==0.3.34
+langchain_openai==1.1.14
 langchain-google-genai==2.1.5
 spacy==3.8.7
 
