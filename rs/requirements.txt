@@ -45,7 +45,7 @@ gradio==5.35.0
 
 # ===== DATA PROCESSING =====
 datasets==3.6.0
-json-repair==0.40.0
+json-repair==0.60.1
 jsonlines==4.0.0
 python-dotenv==1.0.0
 requests>=2.32.5
